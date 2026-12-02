@@ -1,44 +1,52 @@
-# Huddle Landing Page
+# Huddle landing page with single introductory section
 
-A responsive landing page built as part of the Frontend Mentor “Huddle landing page with single introductory section” challenge. The page features a hero illustration, headline, descriptive text, a primary call‑to‑action button, and social media links.
+My solution to the [Huddle landing page with single introductory section challenge](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B) on Frontend Mentor, built with HTML and CSS.
 
-![Preview of the NFT card](./preview.jpg)
+**Live site:** https://findmakram.github.io/responsive-landing-page/
 
-## Features
+![Screenshot of the Huddle landing page with single introductory section solution](./screenshot.png)
 
-- Responsive design that adapts to desktop, tablet and mobile screens
-- Semantic HTML5 markup and accessible structure
-- Custom CSS using variables for colours and typography
-- Social media icons implemented with Font Awesome
-- Smooth hover effects on buttons and icons
+## The challenge
 
-## Tech Stack
+Users should be able to:
 
-- HTML5 for semantic markup
-- CSS3 with custom properties, Flexbox and media queries for styling
-- [Font Awesome](https://fontawesome.com/) for social media icons
+- View the optimal layout for the page depending on their device's screen size
+- See hover states for all interactive elements on the page
 
-## Getting Started
+## Built with
 
-To run this project locally:
+- Semantic HTML5 markup
+- CSS custom properties
+- Flexbox
+- Responsive layout with media queries
+
+## Running locally
+
+No build step is needed. Clone the repo and open `index.html` in a browser:
 
 ```bash
-# Clone the repository
-git clone https://github.com/pharaohmak/huddle-landing-page.git
-
-# Navigate into the project directory
-cd huddle-landing-page
-
-# Open index.html in your browser
-# You can double-click the file or serve it via a local web server
+git clone https://github.com/findmakram/responsive-landing-page.git
+cd responsive-landing-page
+open index.html   # or double-click the file
 ```
 
-No build tools are required — this project is a static site.
+## Project structure
 
-## Live Demo
+```
+README.md
+index.html
+preview.jpg
+screenshot.png
+style-guide.md
+styles.css
+design/        Frontend Mentor design references
+```
 
-View the live site hosted here: <https://findmak.com/huddle-landing-page/>.
+## Author
 
-## Credits
+Makram Ibrahim: [findmak.com](https://www.findmak.com) · [GitHub](https://github.com/findmakram) · [LinkedIn](https://www.linkedin.com/in/mak-ibrahim/)
 
-This landing page design comes from [Frontend Mentor](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0). Fonts and icons are courtesy of Google Fonts and Font Awesome.
+## Acknowledgments
+
+Challenge and design by [Frontend Mentor](https://www.frontendmentor.io).
+
